@@ -1,0 +1,37 @@
+
+/* CONFIGURACIÓ GENERAL */
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* COS DE LA PÀGINA */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FFF8F0;
+    color: #333333;
+}
+
+/* CAPÇALERA */
+
+header {
+    background-color: #2F855A;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+header h1 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+/* MENÚ */
+
+nav {
+    background-color: #276749;
+    text-align: center;
+    padding: 15px;
+}
