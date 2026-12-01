@@ -1,3 +1,5 @@
-## Descripció del projecte
+## Descripció del projecte MPO
 
-En aquest projecte hem treballat amb Git i GitHub per gestionar el codi de manera col·laborativa. Hem creat i clonat un repositori, configurat la connexió amb GitHub des de Visual Studio Code i treballat amb diferents branques (*branches*) a partir de la branca principal (`main`), per organitzar els canvis, facilitar el treball en equip i mantenir un control de versions del projecte.
+En aquest projecte hem treballat amb Git i GitHub per gestionar i organitzar el codi de manera col·laborativa. Hem creat i clonat un repositori, configurat la connexió amb GitHub des de Visual Studio Code i treballat amb diferents branques (*branches*) a partir de la branca principal (`main`).
+
+L'objectiu ha estat aprendre a controlar les versions del projecte, organitzar els canvis, treballar de manera coordinada en equip i utilitzar eines com els *commits*, els *push*, els *pull* i les *pull requests* per gestionar el desenvolupament del projecte.
